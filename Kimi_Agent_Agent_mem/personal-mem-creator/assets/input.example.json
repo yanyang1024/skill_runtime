@@ -1,0 +1,95 @@
+{
+  "schema": "personal-mem-creator/v1",
+  "snapshot": {
+    "id": "mem_example_001",
+    "created_at": "2026-12-02"
+  },
+  "memories": [
+    {
+      "id": "P-001",
+      "section": "output_style",
+      "text": "默认使用中文；代码、命令、配置键和专有名词保留原文。",
+      "status": "active",
+      "scope": "user_global",
+      "source": "explicit_user",
+      "supersedes": ["P-000"]
+    },
+    {
+      "id": "P-002",
+      "section": "output_style",
+      "text": "技术方案默认先给推荐结论，再说明关键备选、取舍和舍弃理由。",
+      "status": "active",
+      "scope": "user_global",
+      "source": "explicit_user"
+    },
+    {
+      "id": "A-001",
+      "section": "analysis_evidence",
+      "text": "涉及性能、成本或成功率时，说明测试条件、预算和统计口径；无法核验时明确标记。",
+      "status": "active",
+      "scope": "user_global",
+      "source": "explicit_user"
+    },
+    {
+      "id": "W-001",
+      "section": "collaboration",
+      "text": "多步骤或存在方案分歧的任务先给简短计划；目标明确且可逆的小修改可直接执行。",
+      "status": "active",
+      "scope": "user_global",
+      "source": "confirmed_inference"
+    },
+    {
+      "id": "E-001",
+      "section": "tool_environment",
+      "text": "Node.js 项目未指定包管理器时可优先检查 pnpm；已有锁文件或项目命令时以项目为准。",
+      "status": "active",
+      "scope": "user_global",
+      "source": "confirmed_inference",
+      "review_after": "2027-03-01"
+    },
+    {
+      "id": "R-001",
+      "section": "role_context",
+      "text": "讨论内部 Agent 平台时可默认使用 runtime、harness 等术语，不展开基础概念。",
+      "status": "active",
+      "scope": "user_global",
+      "source": "explicit_user"
+    },
+    {
+      "id": "C-001",
+      "section": "output_style",
+      "text": "可能偏好较少的背景说明，但尚未由用户确认。",
+      "status": "candidate",
+      "scope": "user_global",
+      "source": "inferred",
+      "reason": "仅根据一次会话推断，需用户确认"
+    },
+    {
+      "id": "X-001",
+      "section": "tool_environment",
+      "text": "当前仓库使用 pnpm，并以锁文件为准。",
+      "status": "active",
+      "scope": "user_project",
+      "source": "system",
+      "reason": "项目事实应交由项目 AGENTS.md，而非用户全局记忆"
+    },
+    {
+      "id": "T-001",
+      "section": "collaboration",
+      "text": "当前任务已经完成方案设计，下一步实施。",
+      "status": "candidate",
+      "scope": "task",
+      "source": "system",
+      "reason": "任务进度应交由 checkpoint"
+    },
+    {
+      "id": "P-000",
+      "section": "output_style",
+      "text": "默认所有回答都使用英文。",
+      "status": "revoked",
+      "scope": "user_global",
+      "source": "explicit_user",
+      "reason": "已被用户后续中文偏好取代"
+    }
+  ]
+}
