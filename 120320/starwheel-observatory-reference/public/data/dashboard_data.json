@@ -1,0 +1,1300 @@
+{
+  "meta": {
+    "mock": true,
+    "schema_version": "observatory-v1",
+    "generated_at": "2026-12-03T00:00:00+08:00",
+    "session_count": 18
+  },
+  "sessions": [
+    {
+      "session_id": "ses_mock_001",
+      "user_id": "user_01",
+      "cohort": "high_signal",
+      "agent": "research",
+      "skill": "common-data-query",
+      "skill_version": "sha00001",
+      "started_at": "2026-11-11T08:00:00+08:00",
+      "task_type": "document",
+      "tool_calls": 40,
+      "tool_errors": 12,
+      "unfixed_errors": 3,
+      "clarify_count": 0,
+      "tokens_in": 29300,
+      "tokens_out": 3800,
+      "artifacts": 0,
+      "repeated_intent": false,
+      "explicit_preference": false,
+      "loaded_not_called": false,
+      "user_agent_edit": false,
+      "existing_rule_hit": true,
+      "events": [
+        {
+          "event_id": "e01_intent",
+          "kind": "intent",
+          "text": "合成任务 1：完成一份分析并交付结果。"
+        },
+        {
+          "event_id": "e01_failure",
+          "kind": "failure",
+          "text": "合成结果未完全满足任务目标，需要人工判断原因。"
+        }
+      ],
+      "human_labels": {
+        "task_outcome": "failed",
+        "friction": "none",
+        "attribution": "skill",
+        "preference_type": "none",
+        "actionable": true
+      },
+      "model_annotation": {
+        "label": "error_attribution",
+        "subtype": "skill",
+        "target": "skill",
+        "evidence_refs": [
+          {
+            "event_id": "e01_failure",
+            "excerpt": "合成结果未完全满足任务目标，需要人工判断原因。"
+          }
+        ],
+        "confidence": 0.61,
+        "scope": "this_task",
+        "observed": true,
+        "abstain": false,
+        "reason_code": "skill",
+        "prompt_version": "mock-v1",
+        "model": "deterministic-mock",
+        "taxonomy_version": "taxonomy-v1"
+      }
+    },
+    {
+      "session_id": "ses_mock_002",
+      "user_id": "user_02",
+      "cohort": "high_signal",
+      "agent": "data-service",
+      "skill": "pdf-ocr-parse",
+      "skill_version": "sha00002",
+      "started_at": "2026-11-12T08:00:00+08:00",
+      "task_type": "data_query",
+      "tool_calls": 35,
+      "tool_errors": 10,
+      "unfixed_errors": 0,
+      "clarify_count": 0,
+      "tokens_in": 25750,
+      "tokens_out": 3325,
+      "artifacts": 0,
+      "repeated_intent": false,
+      "explicit_preference": false,
+      "loaded_not_called": false,
+      "user_agent_edit": false,
+      "existing_rule_hit": true,
+      "events": [
+        {
+          "event_id": "e02_intent",
+          "kind": "intent",
+          "text": "合成任务 2：完成一份分析并交付结果。"
+        },
+        {
+          "event_id": "e02_failure",
+          "kind": "failure",
+          "text": "合成结果未完全满足任务目标，需要人工判断原因。"
+        }
+      ],
+      "human_labels": {
+        "task_outcome": "failed",
+        "friction": "none",
+        "attribution": "environment",
+        "preference_type": "none",
+        "actionable": false
+      },
+      "model_annotation": {
+        "label": "unknown",
+        "subtype": "insufficient_evidence",
+        "target": "none",
+        "evidence_refs": [],
+        "confidence": 0.0,
+        "scope": "unknown",
+        "observed": false,
+        "abstain": true,
+        "reason_code": "insufficient_evidence",
+        "prompt_version": "mock-v1",
+        "model": "deterministic-mock",
+        "taxonomy_version": "taxonomy-v1"
+      }
+    },
+    {
+      "session_id": "ses_mock_003",
+      "user_id": "user_03",
+      "cohort": "random",
+      "agent": "general",
+      "skill": "kms-knowledgecard",
+      "skill_version": "sha00003",
+      "started_at": "2026-11-13T08:00:00+08:00",
+      "task_type": "analysis",
+      "tool_calls": 12,
+      "tool_errors": 0,
+      "unfixed_errors": 0,
+      "clarify_count": 2,
+      "tokens_in": 9060,
+      "tokens_out": 1140,
+      "artifacts": 1,
+      "repeated_intent": false,
+      "explicit_preference": false,
+      "loaded_not_called": false,
+      "user_agent_edit": false,
+      "existing_rule_hit": true,
+      "events": [
+        {
+          "event_id": "e03_intent",
+          "kind": "intent",
+          "text": "合成任务 3：完成一份分析并交付结果。"
+        },
+        {
+          "event_id": "e03_clarify",
+          "kind": "clarification",
+          "text": "进行了 2 次澄清；此文本仅用于演示分类。"
+        },
+        {
+          "event_id": "e03_done",
+          "kind": "completion",
+          "text": "合成产物已完成，未观察到后续返工。"
+        }
+      ],
+      "human_labels": {
+        "task_outcome": "success",
+        "friction": "none",
+        "attribution": "none",
+        "preference_type": "none",
+        "actionable": false
+      },
+      "model_annotation": {
+        "label": "interaction_friction",
+        "subtype": "unnecessary_clarification",
+        "target": "agent",
+        "evidence_refs": [
+          {
+            "event_id": "e03_clarify",
+            "excerpt": "进行了 2 次澄清；此文本仅用于演示分类。"
+          }
+        ],
+        "confidence": 0.58,
+        "scope": "this_task",
+        "observed": true,
+        "abstain": false,
+        "reason_code": "unnecessary_clarification",
+        "prompt_version": "mock-v1",
+        "model": "deterministic-mock",
+        "taxonomy_version": "taxonomy-v1"
+      }
+    },
+    {
+      "session_id": "ses_mock_004",
+      "user_id": "user_04",
+      "cohort": "high_signal",
+      "agent": "research",
+      "skill": null,
+      "skill_version": "sha00004",
+      "started_at": "2026-11-14T08:00:00+08:00",
+      "task_type": "document",
+      "tool_calls": 22,
+      "tool_errors": 1,
+      "unfixed_errors": 0,
+      "clarify_count": 3,
+      "tokens_in": 16460,
+      "tokens_out": 2090,
+      "artifacts": 0,
+      "repeated_intent": false,
+      "explicit_preference": false,
+      "loaded_not_called": false,
+      "user_agent_edit": false,
+      "existing_rule_hit": true,
+      "events": [
+        {
+          "event_id": "e04_intent",
+          "kind": "intent",
+          "text": "合成任务 4：完成一份分析并交付结果。"
+        },
+        {
+          "event_id": "e04_clarify",
+          "kind": "clarification",
+          "text": "进行了 3 次澄清；此文本仅用于演示分类。"
+        },
+        {
+          "event_id": "e04_failure",
+          "kind": "failure",
+          "text": "合成结果未完全满足任务目标，需要人工判断原因。"
+        },
+        {
+          "event_id": "e04_friction",
+          "kind": "user_correction",
+          "text": "用户指出部分问题此前已经回答过。"
+        }
+      ],
+      "human_labels": {
+        "task_outcome": "partial",
+        "friction": "unnecessary_clarification",
+        "attribution": "agent",
+        "preference_type": "none",
+        "actionable": true
+      },
+      "model_annotation": {
+        "label": "interaction_friction",
+        "subtype": "unnecessary_clarification",
+        "target": "agent",
+        "evidence_refs": [
+          {
+            "event_id": "e04_friction",
+            "excerpt": "用户指出部分问题此前已经回答过。"
+          }
+        ],
+        "confidence": 0.8,
+        "scope": "this_task",
+        "observed": true,
+        "abstain": false,
+        "reason_code": "unnecessary_clarification",
+        "prompt_version": "mock-v1",
+        "model": "deterministic-mock",
+        "taxonomy_version": "taxonomy-v1"
+      }
+    },
+    {
+      "session_id": "ses_mock_005",
+      "user_id": "user_05",
+      "cohort": "high_signal",
+      "agent": "data-service",
+      "skill": "common-data-query",
+      "skill_version": "sha00005",
+      "started_at": "2026-11-15T08:00:00+08:00",
+      "task_type": "data_query",
+      "tool_calls": 28,
+      "tool_errors": 2,
+      "unfixed_errors": 1,
+      "clarify_count": 0,
+      "tokens_in": 20940,
+      "tokens_out": 2660,
+      "artifacts": 0,
+      "repeated_intent": true,
+      "explicit_preference": false,
+      "loaded_not_called": false,
+      "user_agent_edit": false,
+      "existing_rule_hit": true,
+      "events": [
+        {
+          "event_id": "e05_intent",
+          "kind": "intent",
+          "text": "合成任务 5：完成一份分析并交付结果。"
+        },
+        {
+          "event_id": "e05_retry",
+          "kind": "user_retry",
+          "text": "用户再次描述同一需求，并要求重新处理。"
+        },
+        {
+          "event_id": "e05_failure",
+          "kind": "failure",
+          "text": "合成结果未完全满足任务目标，需要人工判断原因。"
+        }
+      ],
+      "human_labels": {
+        "task_outcome": "failed",
+        "friction": "rework",
+        "attribution": "agent_routing",
+        "preference_type": "none",
+        "actionable": true
+      },
+      "model_annotation": {
+        "label": "interaction_friction",
+        "subtype": "rework",
+        "target": "agent",
+        "evidence_refs": [
+          {
+            "event_id": "e05_retry",
+            "excerpt": "用户再次描述同一需求，并要求重新处理。"
+          }
+        ],
+        "confidence": 0.86,
+        "scope": "this_task",
+        "observed": true,
+        "abstain": false,
+        "reason_code": "rework",
+        "prompt_version": "mock-v1",
+        "model": "deterministic-mock",
+        "taxonomy_version": "taxonomy-v1"
+      }
+    },
+    {
+      "session_id": "ses_mock_006",
+      "user_id": "user_06",
+      "cohort": "high_signal",
+      "agent": "general",
+      "skill": "pdf-ocr-parse",
+      "skill_version": "sha00006",
+      "started_at": "2026-11-16T08:00:00+08:00",
+      "task_type": "analysis",
+      "tool_calls": 8,
+      "tool_errors": 0,
+      "unfixed_errors": 0,
+      "clarify_count": 0,
+      "tokens_in": 6440,
+      "tokens_out": 760,
+      "artifacts": 1,
+      "repeated_intent": false,
+      "explicit_preference": true,
+      "loaded_not_called": false,
+      "user_agent_edit": false,
+      "existing_rule_hit": true,
+      "events": [
+        {
+          "event_id": "e06_intent",
+          "kind": "intent",
+          "text": "合成任务 6：完成一份分析并交付结果。"
+        },
+        {
+          "event_id": "e06_preference",
+          "kind": "preference",
+          "text": "以后默认先给结论，再列证据。"
+        },
+        {
+          "event_id": "e06_done",
+          "kind": "completion",
+          "text": "合成产物已完成，未观察到后续返工。"
+        }
+      ],
+      "human_labels": {
+        "task_outcome": "success",
+        "friction": "none",
+        "attribution": "none",
+        "preference_type": "long_term",
+        "actionable": true
+      },
+      "model_annotation": {
+        "label": "preference",
+        "subtype": "long_term",
+        "target": "user",
+        "evidence_refs": [
+          {
+            "event_id": "e06_preference",
+            "excerpt": "以后默认先给结论，再列证据。"
+          }
+        ],
+        "confidence": 0.92,
+        "scope": "long_term",
+        "observed": true,
+        "abstain": false,
+        "reason_code": "long_term",
+        "prompt_version": "mock-v1",
+        "model": "deterministic-mock",
+        "taxonomy_version": "taxonomy-v1"
+      }
+    },
+    {
+      "session_id": "ses_mock_007",
+      "user_id": "user_07",
+      "cohort": "random",
+      "agent": "research",
+      "skill": "kms-knowledgecard",
+      "skill_version": "sha00007",
+      "started_at": "2026-11-17T08:00:00+08:00",
+      "task_type": "document",
+      "tool_calls": 6,
+      "tool_errors": 0,
+      "unfixed_errors": 0,
+      "clarify_count": 0,
+      "tokens_in": 5080,
+      "tokens_out": 570,
+      "artifacts": 1,
+      "repeated_intent": false,
+      "explicit_preference": true,
+      "loaded_not_called": false,
+      "user_agent_edit": false,
+      "existing_rule_hit": true,
+      "events": [
+        {
+          "event_id": "e07_intent",
+          "kind": "intent",
+          "text": "合成任务 7：完成一份分析并交付结果。"
+        },
+        {
+          "event_id": "e07_preference",
+          "kind": "preference",
+          "text": "这次先按简版输出。"
+        },
+        {
+          "event_id": "e07_done",
+          "kind": "completion",
+          "text": "合成产物已完成，未观察到后续返工。"
+        }
+      ],
+      "human_labels": {
+        "task_outcome": "success",
+        "friction": "none",
+        "attribution": "none",
+        "preference_type": "temporary",
+        "actionable": false
+      },
+      "model_annotation": {
+        "label": "preference",
+        "subtype": "temporary",
+        "target": "user",
+        "evidence_refs": [
+          {
+            "event_id": "e07_preference",
+            "excerpt": "这次先按简版输出。"
+          }
+        ],
+        "confidence": 0.92,
+        "scope": "this_task",
+        "observed": true,
+        "abstain": false,
+        "reason_code": "temporary",
+        "prompt_version": "mock-v1",
+        "model": "deterministic-mock",
+        "taxonomy_version": "taxonomy-v1"
+      }
+    },
+    {
+      "session_id": "ses_mock_008",
+      "user_id": "user_08",
+      "cohort": "low_activity",
+      "agent": "data-service",
+      "skill": null,
+      "skill_version": "sha00008",
+      "started_at": "2026-11-18T08:00:00+08:00",
+      "task_type": "data_query",
+      "tool_calls": 3,
+      "tool_errors": 0,
+      "unfixed_errors": 0,
+      "clarify_count": 0,
+      "tokens_in": 2990,
+      "tokens_out": 285,
+      "artifacts": 1,
+      "repeated_intent": false,
+      "explicit_preference": false,
+      "loaded_not_called": false,
+      "user_agent_edit": false,
+      "existing_rule_hit": false,
+      "events": [
+        {
+          "event_id": "e08_intent",
+          "kind": "intent",
+          "text": "合成任务 8：完成一份分析并交付结果。"
+        },
+        {
+          "event_id": "e08_done",
+          "kind": "completion",
+          "text": "合成产物已完成，未观察到后续返工。"
+        }
+      ],
+      "human_labels": {
+        "task_outcome": "success",
+        "friction": "none",
+        "attribution": "none",
+        "preference_type": "none",
+        "actionable": false
+      },
+      "model_annotation": {
+        "label": "task_outcome",
+        "subtype": "success",
+        "target": "none",
+        "evidence_refs": [
+          {
+            "event_id": "e08_done",
+            "excerpt": "合成产物已完成，未观察到后续返工。"
+          }
+        ],
+        "confidence": 0.9,
+        "scope": "this_task",
+        "observed": true,
+        "abstain": false,
+        "reason_code": "success",
+        "prompt_version": "mock-v1",
+        "model": "deterministic-mock",
+        "taxonomy_version": "taxonomy-v1"
+      }
+    },
+    {
+      "session_id": "ses_mock_009",
+      "user_id": "user_01",
+      "cohort": "low_activity",
+      "agent": "general",
+      "skill": "common-data-query",
+      "skill_version": "sha00009",
+      "started_at": "2026-11-19T08:00:00+08:00",
+      "task_type": "analysis",
+      "tool_calls": 5,
+      "tool_errors": 0,
+      "unfixed_errors": 0,
+      "clarify_count": 0,
+      "tokens_in": 4550,
+      "tokens_out": 475,
+      "artifacts": 0,
+      "repeated_intent": true,
+      "explicit_preference": false,
+      "loaded_not_called": false,
+      "user_agent_edit": false,
+      "existing_rule_hit": false,
+      "events": [
+        {
+          "event_id": "e09_intent",
+          "kind": "intent",
+          "text": "合成任务 9：完成一份分析并交付结果。"
+        },
+        {
+          "event_id": "e09_retry",
+          "kind": "user_retry",
+          "text": "用户再次描述同一需求，并要求重新处理。"
+        },
+        {
+          "event_id": "e09_failure",
+          "kind": "failure",
+          "text": "合成结果未完全满足任务目标，需要人工判断原因。"
+        }
+      ],
+      "human_labels": {
+        "task_outcome": "failed",
+        "friction": "rework",
+        "attribution": "ambiguous",
+        "preference_type": "none",
+        "actionable": true
+      },
+      "model_annotation": {
+        "label": "interaction_friction",
+        "subtype": "rework",
+        "target": "agent",
+        "evidence_refs": [
+          {
+            "event_id": "e09_retry",
+            "excerpt": "用户再次描述同一需求，并要求重新处理。"
+          }
+        ],
+        "confidence": 0.86,
+        "scope": "this_task",
+        "observed": true,
+        "abstain": false,
+        "reason_code": "rework",
+        "prompt_version": "mock-v1",
+        "model": "deterministic-mock",
+        "taxonomy_version": "taxonomy-v1"
+      }
+    },
+    {
+      "session_id": "ses_mock_010",
+      "user_id": "user_02",
+      "cohort": "random",
+      "agent": "research",
+      "skill": "pdf-ocr-parse",
+      "skill_version": "sha00010",
+      "started_at": "2026-11-20T08:00:00+08:00",
+      "task_type": "document",
+      "tool_calls": 18,
+      "tool_errors": 1,
+      "unfixed_errors": 0,
+      "clarify_count": 0,
+      "tokens_in": 14140,
+      "tokens_out": 1710,
+      "artifacts": 1,
+      "repeated_intent": false,
+      "explicit_preference": false,
+      "loaded_not_called": false,
+      "user_agent_edit": false,
+      "existing_rule_hit": false,
+      "events": [
+        {
+          "event_id": "e10_intent",
+          "kind": "intent",
+          "text": "合成任务 10：完成一份分析并交付结果。"
+        },
+        {
+          "event_id": "e10_done",
+          "kind": "completion",
+          "text": "合成产物已完成，未观察到后续返工。"
+        }
+      ],
+      "human_labels": {
+        "task_outcome": "success",
+        "friction": "none",
+        "attribution": "none",
+        "preference_type": "none",
+        "actionable": false
+      },
+      "model_annotation": {
+        "label": "task_outcome",
+        "subtype": "success",
+        "target": "none",
+        "evidence_refs": [
+          {
+            "event_id": "e10_done",
+            "excerpt": "合成产物已完成，未观察到后续返工。"
+          }
+        ],
+        "confidence": 0.9,
+        "scope": "this_task",
+        "observed": true,
+        "abstain": false,
+        "reason_code": "success",
+        "prompt_version": "mock-v1",
+        "model": "deterministic-mock",
+        "taxonomy_version": "taxonomy-v1"
+      }
+    },
+    {
+      "session_id": "ses_mock_011",
+      "user_id": "user_03",
+      "cohort": "high_signal",
+      "agent": "data-service",
+      "skill": "kms-knowledgecard",
+      "skill_version": "sha00011",
+      "started_at": "2026-11-21T08:00:00+08:00",
+      "task_type": "data_query",
+      "tool_calls": 30,
+      "tool_errors": 1,
+      "unfixed_errors": 0,
+      "clarify_count": 0,
+      "tokens_in": 23000,
+      "tokens_out": 2850,
+      "artifacts": 0,
+      "repeated_intent": true,
+      "explicit_preference": false,
+      "loaded_not_called": false,
+      "user_agent_edit": false,
+      "existing_rule_hit": true,
+      "events": [
+        {
+          "event_id": "e11_intent",
+          "kind": "intent",
+          "text": "合成任务 11：完成一份分析并交付结果。"
+        },
+        {
+          "event_id": "e11_retry",
+          "kind": "user_retry",
+          "text": "用户再次描述同一需求，并要求重新处理。"
+        },
+        {
+          "event_id": "e11_failure",
+          "kind": "failure",
+          "text": "合成结果未完全满足任务目标，需要人工判断原因。"
+        }
+      ],
+      "human_labels": {
+        "task_outcome": "failed",
+        "friction": "rework",
+        "attribution": "agent_routing",
+        "preference_type": "none",
+        "actionable": true
+      },
+      "model_annotation": {
+        "label": "interaction_friction",
+        "subtype": "rework",
+        "target": "agent",
+        "evidence_refs": [
+          {
+            "event_id": "e11_retry",
+            "excerpt": "用户再次描述同一需求，并要求重新处理。"
+          }
+        ],
+        "confidence": 0.86,
+        "scope": "this_task",
+        "observed": true,
+        "abstain": false,
+        "reason_code": "rework",
+        "prompt_version": "mock-v1",
+        "model": "deterministic-mock",
+        "taxonomy_version": "taxonomy-v1"
+      }
+    },
+    {
+      "session_id": "ses_mock_012",
+      "user_id": "user_04",
+      "cohort": "random",
+      "agent": "general",
+      "skill": null,
+      "skill_version": "sha00012",
+      "started_at": "2026-11-22T08:00:00+08:00",
+      "task_type": "analysis",
+      "tool_calls": 14,
+      "tool_errors": 0,
+      "unfixed_errors": 0,
+      "clarify_count": 0,
+      "tokens_in": 11420,
+      "tokens_out": 1330,
+      "artifacts": 0,
+      "repeated_intent": false,
+      "explicit_preference": false,
+      "loaded_not_called": false,
+      "user_agent_edit": false,
+      "existing_rule_hit": false,
+      "events": [
+        {
+          "event_id": "e12_intent",
+          "kind": "intent",
+          "text": "合成任务 12：完成一份分析并交付结果。"
+        }
+      ],
+      "human_labels": {
+        "task_outcome": "abandoned",
+        "friction": "none",
+        "attribution": "user_abort",
+        "preference_type": "none",
+        "actionable": false
+      },
+      "model_annotation": {
+        "label": "unknown",
+        "subtype": "insufficient_evidence",
+        "target": "none",
+        "evidence_refs": [],
+        "confidence": 0.0,
+        "scope": "unknown",
+        "observed": false,
+        "abstain": true,
+        "reason_code": "insufficient_evidence",
+        "prompt_version": "mock-v1",
+        "model": "deterministic-mock",
+        "taxonomy_version": "taxonomy-v1"
+      }
+    },
+    {
+      "session_id": "ses_mock_013",
+      "user_id": "user_05",
+      "cohort": "random",
+      "agent": "research",
+      "skill": "common-data-query",
+      "skill_version": "sha00013",
+      "started_at": "2026-11-23T08:00:00+08:00",
+      "task_type": "document",
+      "tool_calls": 10,
+      "tool_errors": 0,
+      "unfixed_errors": 0,
+      "clarify_count": 0,
+      "tokens_in": 8600,
+      "tokens_out": 950,
+      "artifacts": 1,
+      "repeated_intent": false,
+      "explicit_preference": false,
+      "loaded_not_called": true,
+      "user_agent_edit": false,
+      "existing_rule_hit": false,
+      "events": [
+        {
+          "event_id": "e13_intent",
+          "kind": "intent",
+          "text": "合成任务 13：完成一份分析并交付结果。"
+        },
+        {
+          "event_id": "e13_done",
+          "kind": "completion",
+          "text": "合成产物已完成，未观察到后续返工。"
+        }
+      ],
+      "human_labels": {
+        "task_outcome": "success",
+        "friction": "none",
+        "attribution": "none",
+        "preference_type": "none",
+        "actionable": false
+      },
+      "model_annotation": {
+        "label": "task_outcome",
+        "subtype": "success",
+        "target": "none",
+        "evidence_refs": [
+          {
+            "event_id": "e13_done",
+            "excerpt": "合成产物已完成，未观察到后续返工。"
+          }
+        ],
+        "confidence": 0.9,
+        "scope": "this_task",
+        "observed": true,
+        "abstain": false,
+        "reason_code": "success",
+        "prompt_version": "mock-v1",
+        "model": "deterministic-mock",
+        "taxonomy_version": "taxonomy-v1"
+      }
+    },
+    {
+      "session_id": "ses_mock_014",
+      "user_id": "user_06",
+      "cohort": "random",
+      "agent": "data-service",
+      "skill": "pdf-ocr-parse",
+      "skill_version": "sha00014",
+      "started_at": "2026-11-24T08:00:00+08:00",
+      "task_type": "data_query",
+      "tool_calls": 4,
+      "tool_errors": 0,
+      "unfixed_errors": 0,
+      "clarify_count": 0,
+      "tokens_in": 4320,
+      "tokens_out": 380,
+      "artifacts": 0,
+      "repeated_intent": false,
+      "explicit_preference": false,
+      "loaded_not_called": false,
+      "user_agent_edit": false,
+      "existing_rule_hit": false,
+      "events": [
+        {
+          "event_id": "e14_intent",
+          "kind": "intent",
+          "text": "合成任务 14：完成一份分析并交付结果。"
+        },
+        {
+          "event_id": "e14_preference",
+          "kind": "preference",
+          "text": "这次先按简版输出。"
+        },
+        {
+          "event_id": "e14_unknown",
+          "kind": "note",
+          "text": "证据不足，无法判断任务结果。"
+        }
+      ],
+      "human_labels": {
+        "task_outcome": "unknown",
+        "friction": "unknown",
+        "attribution": "ambiguous",
+        "preference_type": "unknown",
+        "actionable": false
+      },
+      "model_annotation": {
+        "label": "preference",
+        "subtype": "temporary",
+        "target": "user",
+        "evidence_refs": [
+          {
+            "event_id": "e14_preference",
+            "excerpt": "这次先按简版输出。"
+          }
+        ],
+        "confidence": 0.92,
+        "scope": "this_task",
+        "observed": true,
+        "abstain": false,
+        "reason_code": "temporary",
+        "prompt_version": "mock-v1",
+        "model": "deterministic-mock",
+        "taxonomy_version": "taxonomy-v1"
+      }
+    },
+    {
+      "session_id": "ses_mock_015",
+      "user_id": "user_07",
+      "cohort": "high_signal",
+      "agent": "general",
+      "skill": "kms-knowledgecard",
+      "skill_version": "sha00015",
+      "started_at": "2026-11-25T08:00:00+08:00",
+      "task_type": "analysis",
+      "tool_calls": 16,
+      "tool_errors": 0,
+      "unfixed_errors": 0,
+      "clarify_count": 0,
+      "tokens_in": 13180,
+      "tokens_out": 1520,
+      "artifacts": 1,
+      "repeated_intent": false,
+      "explicit_preference": true,
+      "loaded_not_called": false,
+      "user_agent_edit": true,
+      "existing_rule_hit": true,
+      "events": [
+        {
+          "event_id": "e15_intent",
+          "kind": "intent",
+          "text": "合成任务 15：完成一份分析并交付结果。"
+        },
+        {
+          "event_id": "e15_preference",
+          "kind": "preference",
+          "text": "以后默认先给结论，再列证据。"
+        },
+        {
+          "event_id": "e15_done",
+          "kind": "completion",
+          "text": "合成产物已完成，未观察到后续返工。"
+        }
+      ],
+      "human_labels": {
+        "task_outcome": "success",
+        "friction": "none",
+        "attribution": "none",
+        "preference_type": "long_term",
+        "actionable": true
+      },
+      "model_annotation": {
+        "label": "preference",
+        "subtype": "long_term",
+        "target": "user",
+        "evidence_refs": [
+          {
+            "event_id": "e15_preference",
+            "excerpt": "以后默认先给结论，再列证据。"
+          }
+        ],
+        "confidence": 0.92,
+        "scope": "long_term",
+        "observed": true,
+        "abstain": false,
+        "reason_code": "long_term",
+        "prompt_version": "mock-v1",
+        "model": "deterministic-mock",
+        "taxonomy_version": "taxonomy-v1"
+      }
+    },
+    {
+      "session_id": "ses_mock_016",
+      "user_id": "user_08",
+      "cohort": "high_signal",
+      "agent": "research",
+      "skill": null,
+      "skill_version": "sha00016",
+      "started_at": "2026-11-26T08:00:00+08:00",
+      "task_type": "document",
+      "tool_calls": 26,
+      "tool_errors": 8,
+      "unfixed_errors": 2,
+      "clarify_count": 0,
+      "tokens_in": 20580,
+      "tokens_out": 2470,
+      "artifacts": 0,
+      "repeated_intent": false,
+      "explicit_preference": false,
+      "loaded_not_called": false,
+      "user_agent_edit": false,
+      "existing_rule_hit": true,
+      "events": [
+        {
+          "event_id": "e16_intent",
+          "kind": "intent",
+          "text": "合成任务 16：完成一份分析并交付结果。"
+        },
+        {
+          "event_id": "e16_failure",
+          "kind": "failure",
+          "text": "合成结果未完全满足任务目标，需要人工判断原因。"
+        }
+      ],
+      "human_labels": {
+        "task_outcome": "failed",
+        "friction": "none",
+        "attribution": "input",
+        "preference_type": "none",
+        "actionable": false
+      },
+      "model_annotation": {
+        "label": "error_attribution",
+        "subtype": "skill",
+        "target": "skill",
+        "evidence_refs": [
+          {
+            "event_id": "e16_failure",
+            "excerpt": "合成结果未完全满足任务目标，需要人工判断原因。"
+          }
+        ],
+        "confidence": 0.61,
+        "scope": "this_task",
+        "observed": true,
+        "abstain": false,
+        "reason_code": "skill",
+        "prompt_version": "mock-v1",
+        "model": "deterministic-mock",
+        "taxonomy_version": "taxonomy-v1"
+      }
+    },
+    {
+      "session_id": "ses_mock_017",
+      "user_id": "user_01",
+      "cohort": "random",
+      "agent": "data-service",
+      "skill": "common-data-query",
+      "skill_version": "sha00017",
+      "started_at": "2026-11-27T08:00:00+08:00",
+      "task_type": "data_query",
+      "tool_calls": 65,
+      "tool_errors": 2,
+      "unfixed_errors": 0,
+      "clarify_count": 1,
+      "tokens_in": 49150,
+      "tokens_out": 6175,
+      "artifacts": 1,
+      "repeated_intent": false,
+      "explicit_preference": false,
+      "loaded_not_called": false,
+      "user_agent_edit": false,
+      "existing_rule_hit": true,
+      "events": [
+        {
+          "event_id": "e17_intent",
+          "kind": "intent",
+          "text": "合成任务 17：完成一份分析并交付结果。"
+        },
+        {
+          "event_id": "e17_clarify",
+          "kind": "clarification",
+          "text": "进行了 1 次澄清；此文本仅用于演示分类。"
+        },
+        {
+          "event_id": "e17_done",
+          "kind": "completion",
+          "text": "合成产物已完成，未观察到后续返工。"
+        }
+      ],
+      "human_labels": {
+        "task_outcome": "success",
+        "friction": "none",
+        "attribution": "none",
+        "preference_type": "none",
+        "actionable": false
+      },
+      "model_annotation": {
+        "label": "task_outcome",
+        "subtype": "success",
+        "target": "none",
+        "evidence_refs": [
+          {
+            "event_id": "e17_done",
+            "excerpt": "合成产物已完成，未观察到后续返工。"
+          }
+        ],
+        "confidence": 0.9,
+        "scope": "this_task",
+        "observed": true,
+        "abstain": false,
+        "reason_code": "success",
+        "prompt_version": "mock-v1",
+        "model": "deterministic-mock",
+        "taxonomy_version": "taxonomy-v1"
+      }
+    },
+    {
+      "session_id": "ses_mock_018",
+      "user_id": "user_02",
+      "cohort": "high_signal",
+      "agent": "general",
+      "skill": "pdf-ocr-parse",
+      "skill_version": "sha00018",
+      "started_at": "2026-11-28T08:00:00+08:00",
+      "task_type": "analysis",
+      "tool_calls": 32,
+      "tool_errors": 4,
+      "unfixed_errors": 2,
+      "clarify_count": 2,
+      "tokens_in": 25160,
+      "tokens_out": 3040,
+      "artifacts": 0,
+      "repeated_intent": true,
+      "explicit_preference": false,
+      "loaded_not_called": false,
+      "user_agent_edit": false,
+      "existing_rule_hit": true,
+      "events": [
+        {
+          "event_id": "e18_intent",
+          "kind": "intent",
+          "text": "合成任务 18：完成一份分析并交付结果。"
+        },
+        {
+          "event_id": "e18_clarify",
+          "kind": "clarification",
+          "text": "进行了 2 次澄清；此文本仅用于演示分类。"
+        },
+        {
+          "event_id": "e18_retry",
+          "kind": "user_retry",
+          "text": "用户再次描述同一需求，并要求重新处理。"
+        },
+        {
+          "event_id": "e18_failure",
+          "kind": "failure",
+          "text": "合成结果未完全满足任务目标，需要人工判断原因。"
+        }
+      ],
+      "human_labels": {
+        "task_outcome": "partial",
+        "friction": "rework",
+        "attribution": "skill",
+        "preference_type": "none",
+        "actionable": true
+      },
+      "model_annotation": {
+        "label": "interaction_friction",
+        "subtype": "rework",
+        "target": "agent",
+        "evidence_refs": [
+          {
+            "event_id": "e18_retry",
+            "excerpt": "用户再次描述同一需求，并要求重新处理。"
+          }
+        ],
+        "confidence": 0.86,
+        "scope": "this_task",
+        "observed": true,
+        "abstain": false,
+        "reason_code": "rework",
+        "prompt_version": "mock-v1",
+        "model": "deterministic-mock",
+        "taxonomy_version": "taxonomy-v1"
+      }
+    }
+  ],
+  "signal_results": [
+    {
+      "signal_id": "high_error_rate",
+      "name": "高工具错误率 → Skill 归因",
+      "n": 18,
+      "judged": 16,
+      "unjudged": 2,
+      "selected": 3,
+      "tp": 1,
+      "fp": 2,
+      "fn": 1,
+      "tn": 12,
+      "precision": 0.3333,
+      "recall": 0.5,
+      "coverage": 0.1667,
+      "lift": 2.6664,
+      "actionable_yield": 0.0556
+    },
+    {
+      "signal_id": "clarify_ge_2",
+      "name": "澄清至少 2 次 → 交互摩擦",
+      "n": 18,
+      "judged": 17,
+      "unjudged": 1,
+      "selected": 3,
+      "tp": 2,
+      "fp": 1,
+      "fn": 3,
+      "tn": 11,
+      "precision": 0.6667,
+      "recall": 0.4,
+      "coverage": 0.1667,
+      "lift": 2.2669,
+      "actionable_yield": 0.1111
+    },
+    {
+      "signal_id": "repeated_intent",
+      "name": "重复同一意图 → 返工",
+      "n": 18,
+      "judged": 17,
+      "unjudged": 1,
+      "selected": 4,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 13,
+      "precision": 1.0,
+      "recall": 1.0,
+      "coverage": 0.2222,
+      "lift": 4.2499,
+      "actionable_yield": 0.2222
+    },
+    {
+      "signal_id": "explicit_preference",
+      "name": "显式偏好 → 长期偏好",
+      "n": 18,
+      "judged": 17,
+      "unjudged": 1,
+      "selected": 3,
+      "tp": 2,
+      "fp": 1,
+      "fn": 0,
+      "tn": 14,
+      "precision": 0.6667,
+      "recall": 1.0,
+      "coverage": 0.1667,
+      "lift": 5.6692,
+      "actionable_yield": 0.1111
+    }
+  ],
+  "threshold_replay": [
+    {
+      "field": "clarify_count",
+      "threshold": 1,
+      "n": 18,
+      "judged": 17,
+      "unjudged": 1,
+      "selected": 4,
+      "tp": 2,
+      "fp": 2,
+      "fn": 3,
+      "tn": 10,
+      "precision": 0.5,
+      "recall": 0.4,
+      "coverage": 0.2222,
+      "lift": 1.7001,
+      "actionable_yield": 0.1111
+    },
+    {
+      "field": "clarify_count",
+      "threshold": 2,
+      "n": 18,
+      "judged": 17,
+      "unjudged": 1,
+      "selected": 3,
+      "tp": 2,
+      "fp": 1,
+      "fn": 3,
+      "tn": 11,
+      "precision": 0.6667,
+      "recall": 0.4,
+      "coverage": 0.1667,
+      "lift": 2.2669,
+      "actionable_yield": 0.1111
+    },
+    {
+      "field": "clarify_count",
+      "threshold": 3,
+      "n": 18,
+      "judged": 17,
+      "unjudged": 1,
+      "selected": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 4,
+      "tn": 12,
+      "precision": 1.0,
+      "recall": 0.2,
+      "coverage": 0.0556,
+      "lift": 3.4002,
+      "actionable_yield": 0.0556
+    },
+    {
+      "field": "clarify_count",
+      "threshold": 4,
+      "n": 18,
+      "judged": 17,
+      "unjudged": 1,
+      "selected": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 5,
+      "tn": 12,
+      "precision": null,
+      "recall": 0.0,
+      "coverage": 0.0,
+      "lift": null,
+      "actionable_yield": 0.0
+    }
+  ],
+  "classifier_comparison": [
+    {
+      "n": 18,
+      "judged": 17,
+      "unjudged": 1,
+      "selected": 6,
+      "tp": 5,
+      "fp": 1,
+      "fn": 0,
+      "tn": 11,
+      "precision": 0.8333,
+      "recall": 1.0,
+      "coverage": 0.3333,
+      "lift": 2.8334,
+      "actionable_yield": 0.2778,
+      "name": "deterministic-mock / mock-v1",
+      "target": "交互摩擦",
+      "prompt_version": "mock-v1"
+    }
+  ]
+}

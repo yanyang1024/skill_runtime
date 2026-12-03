@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["session_id", "user_id", "cohort", "agent", "started_at", "events", "human_labels"],
+  "properties": {
+    "session_id": {"type": "string"},
+    "user_id": {"type": "string"},
+    "cohort": {"type": "string", "enum": ["high_signal", "random", "low_activity"]},
+    "agent": {"type": "string"},
+    "skill": {"type": ["string", "null"]},
+    "skill_version": {"type": "string"},
+    "started_at": {"type": "string"},
+    "events": {"type": "array", "minItems": 1},
+    "human_labels": {"type": "object", "description": "Synthetic review truth, kept separate from model output."}
+  }
+}

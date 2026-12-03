@@ -1,0 +1,7 @@
+{
+  "version": "taxonomy-v1",
+  "labels": ["task_outcome", "interaction_friction", "error_attribution", "preference", "unknown"],
+  "subtypes": ["success", "partial", "failed", "abandoned", "rework", "unnecessary_clarification", "skill", "agent_routing", "tool", "input", "environment", "user_abort", "long_term", "project", "temporary", "insufficient_evidence", "ambiguous", "none"],
+  "targets": ["user", "agent", "skill", "tool", "input", "environment", "none"],
+  "scopes": ["this_task", "project", "long_term", "unknown"]
+}

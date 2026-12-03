@@ -1,0 +1,9 @@
+{
+  "version": "signals-v1",
+  "signals": [
+    {"id": "high_error_rate", "field": "tool_errors/tool_calls", "operator": ">=", "threshold": 0.2, "truth": "attribution == skill", "action": "skill_review"},
+    {"id": "clarify_ge_2", "field": "clarify_count", "operator": ">=", "threshold": 2, "truth": "friction != none", "action": "review_only"},
+    {"id": "repeated_intent", "field": "repeated_intent", "operator": "==", "threshold": true, "truth": "friction == rework", "action": "review_only"},
+    {"id": "explicit_preference", "field": "explicit_preference", "operator": "==", "threshold": true, "truth": "preference_type == long_term", "action": "memory_candidate_review"}
+  ]
+}

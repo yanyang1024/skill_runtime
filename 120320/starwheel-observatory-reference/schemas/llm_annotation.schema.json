@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["label", "subtype", "target", "evidence_refs", "confidence", "scope", "observed", "abstain", "reason_code", "prompt_version", "model"],
+  "properties": {
+    "label": {"type": "string"},
+    "subtype": {"type": "string"},
+    "target": {"type": "string"},
+    "evidence_refs": {"type": "array", "items": {"type": "object", "required": ["event_id", "excerpt"]}},
+    "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+    "scope": {"type": "string"},
+    "observed": {"type": "boolean"},
+    "abstain": {"type": "boolean"},
+    "reason_code": {"type": "string"},
+    "prompt_version": {"type": "string"},
+    "model": {"type": "string"}
+  }
+}
