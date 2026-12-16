@@ -1,0 +1,26 @@
+{
+  "host": "127.0.0.1",
+  "port": 8000,
+  "upload_max_mb": 80,
+  "llm": {
+    "mode": "mock",
+    "base_url": "http://intranet-llm.example/v1",
+    "model": "your-model-name",
+    "api_key_env": "AI_READER_LLM_API_KEY",
+    "extra_body": {},
+    "timeout": 120,
+    "json_mode": false
+  },
+  "kb": {
+    "mode": "mock",
+    "base_url": "http://intranet-weknora.example",
+    "api_key_env": "AI_READER_KB_API_KEY",
+    "tenant_id": "",
+    "default_collection": "",
+    "timeout": 30
+  },
+  "ocr": {
+    "mode": "mock",
+    "base_url": ""
+  }
+}

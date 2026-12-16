@@ -1,0 +1,12 @@
+# Runtime dependencies (Python 3.12+). Install with a pinned intranet pip mirror:
+#   python3.12 -m venv .venv && .venv/bin/pip install -r requirements.txt
+fastapi==0.168.1
+uvicorn[standard]==0.57.0
+httpx==0.29.0
+pydantic==2.14.4
+python-multipart==0.0.34
+pymupdf==1.26.7
+pypdf==7.4.0
+openpyxl==3.1.5
+markdown-it-py==4.3.0
+beautifulsoup4==4.15.0
